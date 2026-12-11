@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="sem-1-lab-07-directory-tree.Tests/sem-1-lab-07-directory-tree.Tests.csproj" />
+  <Project Path="sem-1-lab-07-directory-tree/sem-1-lab-07-directory-tree.csproj" />
+</Solution>
